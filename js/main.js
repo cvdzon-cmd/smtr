@@ -13,7 +13,7 @@ const DEMO_CURSUSSEN = [
     datum: '2026-06-12',
     locatie: 'Spijkenisse',
     beschrijving: 'Jaarlijkse herhaling voor gecertificeerde BHV\'ers. Halve dag, incl. praktijkoefeningen.',
-    prijs: '€ 195,-',
+    prijs: '€ 195',
     plaatsen: 12,
     bezet: 7
   },
@@ -22,7 +22,7 @@ const DEMO_CURSUSSEN = [
     datum: '2026-07-03',
     locatie: 'Rotterdam',
     beschrijving: 'Jaarlijkse herhaling voor gecertificeerde BHV\'ers. Halve dag, incl. praktijkoefeningen.',
-    prijs: '€ 195,-',
+    prijs: '€ 195',
     plaatsen: 12,
     bezet: 11
   },
@@ -31,7 +31,7 @@ const DEMO_CURSUSSEN = [
     datum: '2026-06-20',
     locatie: 'Spijkenisse',
     beschrijving: 'Tweedaagse basisopleiding BHV. NIBHV-erkend diploma na afronding.',
-    prijs: '€ 295,-',
+    prijs: '€ 295',
     plaatsen: 10,
     bezet: 3
   },
@@ -40,7 +40,7 @@ const DEMO_CURSUSSEN = [
     datum: '2026-07-15',
     locatie: 'Spijkenisse',
     beschrijving: 'Herhaling voor BHV-ploegleiders. Leidinggevende vaardigheden en coördinatie.',
-    prijs: '€ 245,-',
+    prijs: '€ 245',
     plaatsen: 8,
     bezet: 2
   },
@@ -49,7 +49,7 @@ const DEMO_CURSUSSEN = [
     datum: '2026-06-27',
     locatie: 'Rotterdam',
     beschrijving: 'B-VCA voor uitvoerende medewerkers. Eén dag, direct examen mogelijk.',
-    prijs: '€ 175,-',
+    prijs: '€ 175',
     plaatsen: 15,
     bezet: 15
   },
@@ -58,7 +58,7 @@ const DEMO_CURSUSSEN = [
     datum: '2026-07-10',
     locatie: 'Spijkenisse',
     beschrijving: 'VOL-VCA voor leidinggevenden en ZZP\'ers. Examen via gecertificeerd instituut.',
-    prijs: '€ 225,-',
+    prijs: '€ 225',
     plaatsen: 12,
     bezet: 4
   }
@@ -184,7 +184,7 @@ function parseCSV(tekst) {
 async function laadCursussen() {
   if (EXCEL_CSV_URL) {
     try {
-      const res = await fetch(EXCEL_CSV_URL);
+      const res = await fetch(EXCEL_CSV_URL + '?v=' + Date.now(), { cache: 'no-store' });
       const tekst = await res.text();
       renderGrid(parseCSV(tekst));
       return;
