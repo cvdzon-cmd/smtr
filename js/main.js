@@ -1,13 +1,10 @@
 /* =============================================
    SMTR — main.js
-   Laadt cursussen uit Excel Online CSV of demodata.
-   Stel EXCEL_CSV_URL in zodra het Excel-bestand
-   is gepubliceerd via "Publiceren op internet" in
-   Excel Online (Bestand → Delen → Publiceren op internet
-   → kies CSV → kopieer de URL).
+   Laadt cursussen uit cursussen.csv (op de server).
+   Upload via upload.bat als je de Excel hebt bijgewerkt.
    ============================================= */
 
-const EXCEL_CSV_URL = ''; // ← hier de Excel Online CSV-URL invullen
+const EXCEL_CSV_URL = 'cursussen.csv'; // CSV op de server
 
 /* --- DEMO DATA (actief zolang EXCEL_CSV_URL leeg is) --- */
 const DEMO_CURSUSSEN = [
