@@ -1,0 +1,401 @@
+<h2 class="sr-only">SMTR — Eén deelbare branding-presentatie voor Lies met cover, tien logo concepten, kleurpalet, typografie, doelgroepen en werkende boekingsdemo.</h2>
+
+<style>
+  .ix{
+    --r:#C8102E; --rd:#A50C24; --g:#2E7D5B; --gd:#1F5C42;
+    --d:#1A2B33; --m:#5A6770; --ml:#8A949B;
+    --l:#F4F6F7; --a:#F0F4F2; --bd:#e6e9eb;
+    font-family:var(--font-sans);color:var(--d);line-height:1.55;
+    background:#fff;border-radius:var(--border-radius-lg);overflow:hidden;
+    border:0.5px solid var(--color-border-tertiary);
+  }
+  .ix *{box-sizing:border-box}
+  .ix a{color:inherit;text-decoration:none}
+  .ix h1,.ix h2,.ix h3{margin:0;letter-spacing:-0.5px;font-weight:500}
+
+  /* TOP STRIP */
+  .ix .top{background:var(--d);color:#fff;padding:7px 18px;display:flex;justify-content:space-between;align-items:center;font-size:11px}
+  .ix .top .lf{display:flex;align-items:center;gap:7px}
+  .ix .top .dot{width:6px;height:6px;border-radius:50%;background:var(--g)}
+  .ix .top .rg{color:rgba(255,255,255,.6)}
+
+  /* NAV */
+  .ix .nav{background:#fff;border-bottom:1px solid #eef0f1;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;position:sticky;top:0;z-index:5}
+  .ix .lo{display:flex;align-items:center;gap:8px;font-weight:500;font-size:16px;letter-spacing:-0.5px}
+  .ix .lo .mk{width:26px;height:26px;border-radius:6px;background:var(--d);position:relative;flex-shrink:0}
+  .ix .lo .mk:before{content:"";position:absolute;left:4px;top:4px;width:7px;height:7px;background:var(--r);border-radius:1.5px}
+  .ix .lo .mk:after{content:"";position:absolute;right:4px;bottom:4px;width:7px;height:7px;background:var(--g);border-radius:1.5px}
+  .ix .lo .mk i{position:absolute;left:50%;top:50%;width:5px;height:5px;background:#fff;border-radius:50%;transform:translate(-50%,-50%)}
+  .ix .lo .dt{color:var(--r)}
+  .ix .nv{display:flex;gap:14px;font-size:11.5px;font-weight:500}
+  .ix .nv a{color:var(--d);cursor:pointer}
+  .ix .nv a:hover{color:var(--r)}
+  .ix .hcta{display:flex;gap:6px}
+  .ix .b{display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:7px 13px;border-radius:99px;font-weight:500;font-size:11.5px;cursor:pointer;border:1px solid transparent;font-family:inherit}
+  .ix .bp{background:var(--r);color:#fff}
+  .ix .bp:hover{background:var(--rd)}
+  .ix .bg{background:transparent;color:var(--d);border-color:#dee2e4}
+  .ix .bg:hover{border-color:var(--d)}
+
+  /* COVER */
+  .ix .cover{padding:36px 18px 30px;background:linear-gradient(180deg,#fff 0%,var(--a) 100%);position:relative;overflow:hidden}
+  .ix .cover .blob1{position:absolute;top:-80px;right:-80px;width:240px;height:240px;border-radius:50%;background:rgba(200,16,46,.07);z-index:0}
+  .ix .cover .blob2{position:absolute;bottom:-60px;left:-60px;width:200px;height:200px;border-radius:50%;background:rgba(46,125,91,.08);z-index:0}
+  .ix .cover .inner{position:relative;z-index:1}
+  .ix .eb{display:inline-flex;align-items:center;gap:8px;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--r);font-weight:500;margin-bottom:14px}
+  .ix .eb .acc{display:inline-block;width:24px;height:2px;background:var(--r)}
+  .ix .cover h1{font-size:30px;line-height:1.05;letter-spacing:-1.2px;margin-bottom:12px;font-weight:500;color:var(--d);max-width:700px}
+  .ix .cover h1 .ac{color:var(--r)}
+  .ix .cover .lead{font-size:13.5px;color:var(--m);max-width:580px;margin:0 0 18px}
+  .ix .cover .pills{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+  .ix .cover .pill{background:#fff;border:1px solid var(--bd);padding:5px 12px;border-radius:99px;font-size:11px;font-weight:500;color:var(--d)}
+  .ix .cover .pill .dt{color:var(--r);margin-right:4px}
+  .ix .cover .meta{font-size:11px;color:var(--m);display:flex;gap:16px;flex-wrap:wrap}
+  .ix .cover .meta b{color:var(--d);font-weight:500}
+
+  /* SECTION */
+  .ix section{padding:36px 18px;border-top:1px solid #eef0f1}
+  .ix section.alt{background:var(--a)}
+  .ix .sh{margin-bottom:20px;display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap}
+  .ix .sh .num{font-size:10px;letter-spacing:2.5px;color:var(--m);font-weight:500;text-transform:uppercase;display:block;margin-bottom:6px}
+  .ix .sh h2{font-size:22px;line-height:1.1;letter-spacing:-0.5px;color:var(--d)}
+  .ix .sh .desc{color:var(--m);font-size:12px;max-width:280px;text-align:right}
+
+  /* HERO LOGO */
+  .ix .lh{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .ix .lh .stage{padding:28px 20px;border-radius:var(--border-radius-lg);display:grid;place-items:center;min-height:160px}
+  .ix .lh .stage.lt{background:#fff;border:1px solid var(--bd)}
+  .ix .lh .stage.dk{background:var(--d)}
+  .ix .lh .stage svg{max-width:90%;max-height:110px}
+
+  /* LOGO GRID */
+  .ix .lgs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+  .ix .lc{background:#fff;border:1px solid var(--bd);border-radius:var(--border-radius-lg);overflow:hidden;transition:transform .15s,border-color .15s}
+  .ix .lc:hover{transform:translateY(-1px);border-color:#dee2e4}
+  .ix .lc .h{padding:10px 14px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eef0f1}
+  .ix .lc .h b{font-size:12px;font-weight:500}
+  .ix .lc .h .nm{font-size:9px;letter-spacing:1.5px;color:var(--m);font-weight:500;background:var(--a);padding:2px 8px;border-radius:99px}
+  .ix .lc .stages{display:grid;grid-template-columns:1fr 1fr}
+  .ix .lc .st{padding:14px;display:grid;place-items:center;min-height:80px}
+  .ix .lc .st.lt{background:#fff}
+  .ix .lc .st.dk{background:var(--d)}
+  .ix .lc .st svg{max-width:100%;max-height:50px}
+  .ix .lc .desc{font-size:10.5px;color:var(--m);padding:9px 14px;background:#fafbfb;border-top:1px solid #eef0f1;line-height:1.5}
+
+  /* PALETTE */
+  .ix .pal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .ix .sw{border-radius:var(--border-radius-md);overflow:hidden;border:1px solid var(--bd)}
+  .ix .sw .clr{height:50px;display:flex;align-items:flex-end;padding:8px 12px;color:#fff;font-weight:500;font-size:10px;letter-spacing:1.5px}
+  .ix .sw .info{padding:8px 12px;background:#fff;font-size:10.5px}
+  .ix .sw .info b{display:block;font-weight:500;margin-bottom:1px}
+  .ix .sw .info span{color:var(--m);font-family:var(--font-mono),monospace}
+
+  /* TYPO */
+  .ix .typo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .ix .tc{padding:18px;background:#fff;border:1px solid var(--bd);border-radius:var(--border-radius-lg)}
+  .ix .tc .lab{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--m);font-weight:500;margin-bottom:8px}
+  .ix .tc .show{color:var(--d);letter-spacing:-1px;line-height:1;margin-bottom:8px;font-weight:500}
+  .ix .tc .show.h{font-size:36px}
+  .ix .tc .show.b{font-size:18px;font-weight:400;letter-spacing:0;color:var(--d);line-height:1.4}
+  .ix .tc .specs{font-size:10.5px;color:var(--m);margin-top:8px;line-height:1.55}
+  .ix .tc .specs b{color:var(--d);font-weight:500}
+
+  /* AUDIENCES */
+  .ix .auds{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+  .ix .au{background:#fff;border-radius:var(--border-radius-lg);padding:14px;border:1px solid var(--bd);border-top:3px solid var(--r);transition:all .15s}
+  .ix .au:nth-child(2){border-top-color:#C57000}
+  .ix .au:nth-child(3){border-top-color:var(--g)}
+  .ix .au:nth-child(4){border-top-color:var(--d)}
+  .ix .au:hover{transform:translateY(-1px)}
+  .ix .au b.t{display:block;font-weight:500;font-size:13px;margin-bottom:5px}
+  .ix .au p{margin:0 0 10px;font-size:11.5px;color:var(--m);line-height:1.55}
+  .ix .au .tags{display:flex;flex-wrap:wrap;gap:4px}
+  .ix .au .tag{background:var(--a);font-size:10px;padding:2px 8px;border-radius:99px;color:var(--d);font-weight:500}
+
+  /* PAGES */
+  .ix .pages{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .ix .pc{background:#fff;border:1px solid var(--bd);border-radius:var(--border-radius-lg);overflow:hidden}
+  .ix .pc .br{background:var(--a);padding:7px 11px;display:flex;align-items:center;gap:6px;border-bottom:1px solid #eef0f1}
+  .ix .pc .dt{width:8px;height:8px;border-radius:50%;background:#dee2e4}
+  .ix .pc .url{flex:1;background:#fff;border:1px solid #dee2e4;border-radius:99px;padding:3px 10px;font-size:10px;color:var(--m);text-align:center;font-family:var(--font-mono),monospace}
+  .ix .pc .body{padding:16px;display:flex;flex-direction:column;gap:10px;min-height:180px}
+  .ix .pc h3{font-size:14px;font-weight:500;letter-spacing:-0.3px;margin-bottom:3px}
+  .ix .pc .pd{color:var(--m);font-size:11.5px;line-height:1.5;margin:0}
+  .ix .pc ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:5px}
+  .ix .pc li{display:flex;gap:7px;font-size:11px;color:var(--d);align-items:flex-start;line-height:1.45}
+  .ix .pc li:before{content:"✓";width:14px;height:14px;background:var(--g);border-radius:50%;color:#fff;display:grid;place-items:center;font-size:9px;font-weight:500;flex-shrink:0;line-height:14px;margin-top:1px}
+  .ix .pc .ac{margin-top:auto;display:flex;gap:6px;flex-wrap:wrap}
+
+  /* CTA */
+  .ix .cta{padding:36px 18px;background:var(--d);color:#fff;position:relative;overflow:hidden;border:none}
+  .ix .cta:before{content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;background:var(--r);opacity:.18;filter:blur(40px)}
+  .ix .cta:after{content:"";position:absolute;left:-50px;bottom:-50px;width:200px;height:200px;border-radius:50%;background:var(--g);opacity:.20;filter:blur(40px)}
+  .ix .cta .row{display:grid;grid-template-columns:1.4fr 0.8fr;gap:20px;align-items:center;position:relative;z-index:1}
+  .ix .cta h2{color:#fff;margin-bottom:6px;font-size:22px;letter-spacing:-0.5px;line-height:1.1}
+  .ix .cta p{color:rgba(255,255,255,.78);font-size:12px;margin:0}
+  .ix .cta .right{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+  .ix .cta .bg{color:#fff;border-color:rgba(255,255,255,.25)}
+  .ix .cta .bg:hover{border-color:#fff}
+  .ix .cta .eb{color:#FF6B85;margin-bottom:8px}
+
+  .ix .ftr{background:var(--d);color:rgba(255,255,255,.55);padding:20px 18px 14px;font-size:11px;border-top:1px solid rgba(255,255,255,.08)}
+  .ix .ftr .grd{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:18px;margin-bottom:14px}
+  .ix .ftr h4{color:#fff;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;margin:0 0 8px;font-weight:500}
+  .ix .ftr ul{list-style:none;padding:0;margin:0}
+  .ix .ftr li{margin-bottom:4px;line-height:1.4}
+  .ix .ftr a{cursor:pointer}
+  .ix .ftr a:hover{color:#fff}
+  .ix .ftr .lo{color:#fff;font-size:16px;margin-bottom:8px}
+  .ix .ftr .lg{display:flex;justify-content:space-between;padding-top:10px;border-top:1px solid rgba(255,255,255,.08);flex-wrap:wrap;gap:6px;font-size:10.5px}
+
+  @media(max-width:600px){
+    .ix .lh,.ix .lgs,.ix .typo,.ix .pages,.ix .cta .row{grid-template-columns:1fr}
+    .ix .auds{grid-template-columns:1fr}
+    .ix .pal{grid-template-columns:repeat(2,1fr)}
+    .ix .nv{display:none}
+    .ix .ftr .grd{grid-template-columns:1fr 1fr}
+    .ix .top .rg{display:none}
+  }
+</style>
+
+<div class="ix">
+
+  <!-- TOP -->
+  <div class="top">
+    <span class="lf"><span class="dot"></span>SMTR Branding presentatie · Concept v1.0 · mei 2026</span>
+    <span class="rg">Voor Lies · klik door en geef feedback</span>
+  </div>
+
+  <!-- NAV -->
+  <div class="nav">
+    <div class="lo"><span class="mk"><i></i></span><span>SMTR<span class="dt">.</span></span></div>
+    <div class="nv">
+      <a onclick="ixScroll('logos')">Logo's</a>
+      <a onclick="ixScroll('kleuren')">Kleuren</a>
+      <a onclick="ixScroll('typo')">Typo</a>
+      <a onclick="ixScroll('doelgroepen')">Doelgroepen</a>
+      <a onclick="ixScroll('pages')">Pagina's</a>
+    </div>
+    <div class="hcta">
+      <span class="b bg" onclick="sendPrompt('Toon de SMTR boekingsdemo opnieuw')">Boekingsdemo</span>
+      <span class="b bp" onclick="sendPrompt('Lies wil graag contact opnemen over de SMTR branding')">Contact</span>
+    </div>
+  </div>
+
+  <!-- COVER -->
+  <div class="cover" id="ix-top">
+    <div class="blob1"></div>
+    <div class="blob2"></div>
+    <div class="inner">
+      <div class="eb"><span class="acc"></span> SAFETY · MEDICAL · TRAINING</div>
+      <h1>Veiligheid die <span class="ac">écht werkt.</span><br>Een nieuwe identiteit voor een 20-jarig vakmerk.</h1>
+      <p class="lead">Deze pagina bundelt het complete branding-voorstel: tien logo richtingen, het kleurpalet, de typografie, propositie per doelgroep en werkende boekings- en contactpagina's. Modern, blended, passend bij de organisaties die SMTR al twee decennia bedient.</p>
+      <div class="pills">
+        <span class="pill"><span class="dt">●</span>10 logo concepten</span>
+        <span class="pill"><span class="dt">●</span>Rood · groen · wit</span>
+        <span class="pill"><span class="dt">●</span>Modern &amp; innovatief</span>
+        <span class="pill"><span class="dt">●</span>NIBHV-erkend</span>
+      </div>
+      <div class="meta">
+        <span><b>Voor:</b> Lies</span>
+        <span><b>Van:</b> Carlo</span>
+        <span><b>Datum:</b> mei 2026</span>
+        <span><b>Status:</b> Concept v1.0</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO LOGO -->
+  <section>
+    <div class="sh">
+      <div><span class="num">01 — VOORKEURSRICHTING</span><h2>Hoofdlogo: monogram in het merkbadge</h2></div>
+      <p class="desc">Voorkeur uit de tien — rustig en herkenbaar, werkt als beeldmerk én woordmerk.</p>
+    </div>
+    <div class="lh">
+      <div class="stage lt">
+        <svg viewBox="0 0 600 220" width="100%">
+          <g transform="translate(40,30)"><rect x="0" y="0" width="160" height="160" rx="20" fill="#1A2B33"/><text x="80" y="118" text-anchor="middle" font-family="Inter,Arial" font-weight="900" font-size="120" fill="#FFF" letter-spacing="-4">S</text><circle cx="138" cy="22" r="10" fill="#C8102E"/><circle cx="138" cy="22" r="4" fill="#2E7D5B"/></g>
+          <g transform="translate(220,0)"><text x="0" y="115" font-family="Inter,Arial" font-weight="900" font-size="92" fill="#1A2B33" letter-spacing="-3">SMTR<tspan fill="#C8102E">.</tspan></text><text x="2" y="148" font-family="Inter,Arial" font-weight="600" font-size="13" fill="#5A6770" letter-spacing="6">SAFETY · MEDICAL · TRAINING</text><rect x="2" y="162" width="40" height="3" fill="#C8102E"/><rect x="46" y="162" width="40" height="3" fill="#2E7D5B"/></g>
+        </svg>
+      </div>
+      <div class="stage dk">
+        <svg viewBox="0 0 600 220" width="100%">
+          <g transform="translate(40,30)"><rect x="0" y="0" width="160" height="160" rx="20" fill="#FFF"/><text x="80" y="118" text-anchor="middle" font-family="Inter,Arial" font-weight="900" font-size="120" fill="#1A2B33" letter-spacing="-4">S</text><circle cx="138" cy="22" r="10" fill="#C8102E"/><circle cx="138" cy="22" r="4" fill="#2E7D5B"/></g>
+          <g transform="translate(220,0)"><text x="0" y="115" font-family="Inter,Arial" font-weight="900" font-size="92" fill="#FFF" letter-spacing="-3">SMTR<tspan fill="#C8102E">.</tspan></text><text x="2" y="148" font-family="Inter,Arial" font-weight="600" font-size="13" fill="#A4ADB2" letter-spacing="6">SAFETY · MEDICAL · TRAINING</text><rect x="2" y="162" width="40" height="3" fill="#C8102E"/><rect x="46" y="162" width="40" height="3" fill="#2E7D5B"/></g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 LOGOS -->
+  <section class="alt" id="ix-logos">
+    <div class="sh">
+      <div><span class="num">02 — ALLE RICHTINGEN</span><h2>Tien logo concepten</h2></div>
+      <p class="desc">Elk concept op licht en donker. Geen kruis-symboliek — moderne alternatieven.</p>
+    </div>
+    <div class="lgs">
+
+      <div class="lc"><div class="h"><b>Pulse Bar</b><span class="nm">01</span></div><div class="stages"><div class="st lt"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(40,40)"><rect x="0" y="0" width="140" height="140" rx="22" fill="#1A2B33"/><path d="M16 70 H44 L54 38 L70 100 L84 50 L96 86 L106 70 H124" fill="none" stroke="#FFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="70" cy="100" r="6" fill="#C8102E"/><circle cx="84" cy="50" r="5" fill="#2E7D5B"/></g><g transform="translate(210,0)"><text x="0" y="118" font-family="Inter,Arial" font-weight="900" font-size="92" fill="#1A2B33" letter-spacing="-3">SMTR</text></g></svg></div><div class="st dk"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(40,40)"><rect x="0" y="0" width="140" height="140" rx="22" fill="#FFF"/><path d="M16 70 H44 L54 38 L70 100 L84 50 L96 86 L106 70 H124" fill="none" stroke="#1A2B33" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="70" cy="100" r="6" fill="#C8102E"/><circle cx="84" cy="50" r="5" fill="#2E7D5B"/></g><g transform="translate(210,0)"><text x="0" y="118" font-family="Inter,Arial" font-weight="900" font-size="92" fill="#FFF" letter-spacing="-3">SMTR</text></g></svg></div></div><div class="desc">Strakke pulslijn in donker vlak. Modern, minimalistisch, sterk leesbaar.</div></div>
+
+      <div class="lc"><div class="h"><b>Shield Arc</b><span class="nm">02</span></div><div class="stages"><div class="st lt"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(30,20)"><path d="M80 0 L160 26 V92 C160 132 124 162 80 168 C36 162 0 132 0 92 V26 Z" fill="#C8102E"/><path d="M30 100 Q80 60 130 100" fill="none" stroke="#FFF" stroke-width="8" stroke-linecap="round"/><path d="M30 116 Q80 76 130 116" fill="none" stroke="#2E7D5B" stroke-width="8" stroke-linecap="round"/><circle cx="80" cy="80" r="6" fill="#FFF"/></g><g transform="translate(220,0)"><text x="0" y="115" font-family="Inter,Arial" font-weight="800" font-size="86" fill="#1A2B33" letter-spacing="-2">SMTR</text></g></svg></div><div class="st dk"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(30,20)"><path d="M80 0 L160 26 V92 C160 132 124 162 80 168 C36 162 0 132 0 92 V26 Z" fill="#C8102E"/><path d="M30 100 Q80 60 130 100" fill="none" stroke="#FFF" stroke-width="8" stroke-linecap="round"/><path d="M30 116 Q80 76 130 116" fill="none" stroke="#2E7D5B" stroke-width="8" stroke-linecap="round"/><circle cx="80" cy="80" r="6" fill="#FFF"/></g><g transform="translate(220,0)"><text x="0" y="115" font-family="Inter,Arial" font-weight="800" font-size="86" fill="#FFF" letter-spacing="-2">SMTR</text></g></svg></div></div><div class="desc">Modern schild met elegante arcs. Premium, B2B-klaar.</div></div>
+
+      <div class="lc"><div class="h"><b>S Spark</b><span class="nm">03</span></div><div class="stages"><div class="st lt"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(30,25)"><rect x="0" y="0" width="160" height="170" rx="20" fill="#C8102E"/><text x="80" y="130" text-anchor="middle" font-family="Inter,Arial" font-weight="900" font-size="150" fill="#FFF" letter-spacing="-6">S</text><path d="M118 26 L132 50 L120 52 L130 78" fill="none" stroke="#2E7D5B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(220,0)"><text x="0" y="115" font-family="Inter,Arial" font-weight="900" font-size="86" fill="#1A2B33" letter-spacing="-3">SMTR</text></g></svg></div><div class="st dk"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(30,25)"><rect x="0" y="0" width="160" height="170" rx="20" fill="#C8102E"/><text x="80" y="130" text-anchor="middle" font-family="Inter,Arial" font-weight="900" font-size="150" fill="#FFF" letter-spacing="-6">S</text><path d="M118 26 L132 50 L120 52 L130 78" fill="none" stroke="#2E7D5B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(220,0)"><text x="0" y="115" font-family="Inter,Arial" font-weight="900" font-size="86" fill="#FFF" letter-spacing="-3">SMTR</text></g></svg></div></div><div class="desc">Bold S met groene vonk. Energie en actie — sterk voor reanimatie.</div></div>
+
+      <div class="lc"><div class="h"><b>Circle Orbit</b><span class="nm">04</span></div><div class="stages"><div class="st lt"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(30,25)"><circle cx="85" cy="85" r="80" fill="#1A2B33"/><circle cx="85" cy="85" r="62" fill="none" stroke="#C8102E" stroke-width="6" stroke-dasharray="60 18" transform="rotate(-30 85 85)"/><circle cx="85" cy="85" r="44" fill="none" stroke="#2E7D5B" stroke-width="6" stroke-dasharray="40 12" transform="rotate(45 85 85)"/><circle cx="85" cy="85" r="14" fill="#FFF"/></g><g transform="translate(220,0)"><text x="0" y="115" font-family="Inter,Arial" font-weight="800" font-size="86" fill="#1A2B33" letter-spacing="-2">SMTR</text></g></svg></div><div class="st dk"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(30,25)"><circle cx="85" cy="85" r="80" fill="#FFF"/><circle cx="85" cy="85" r="62" fill="none" stroke="#C8102E" stroke-width="6" stroke-dasharray="60 18" transform="rotate(-30 85 85)"/><circle cx="85" cy="85" r="44" fill="none" stroke="#2E7D5B" stroke-width="6" stroke-dasharray="40 12" transform="rotate(45 85 85)"/><circle cx="85" cy="85" r="14" fill="#1A2B33"/></g><g transform="translate(220,0)"><text x="0" y="115" font-family="Inter,Arial" font-weight="800" font-size="86" fill="#FFF" letter-spacing="-2">SMTR</text></g></svg></div></div><div class="desc">Twee orbits rond een kern. Symbool voor herhalingscyclus.</div></div>
+
+      <div class="lc"><div class="h"><b>Heart Arc</b><span class="nm">05</span></div><div class="stages"><div class="st lt"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(40,30)"><path d="M85 150 C 30 110 30 60 60 40 C 80 30 85 50 85 60 C 85 50 90 30 110 40 C 140 60 140 110 85 150 Z" fill="#C8102E"/><path d="M50 85 H72 L80 70 L92 100 L102 80 H120" fill="none" stroke="#FFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(220,0)"><text x="0" y="115" font-family="Inter,Arial" font-weight="800" font-size="86" fill="#1A2B33" letter-spacing="-2">SMTR</text></g></svg></div><div class="st dk"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(40,30)"><path d="M85 150 C 30 110 30 60 60 40 C 80 30 85 50 85 60 C 85 50 90 30 110 40 C 140 60 140 110 85 150 Z" fill="#C8102E"/><path d="M50 85 H72 L80 70 L92 100 L102 80 H120" fill="none" stroke="#FFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(220,0)"><text x="0" y="115" font-family="Inter,Arial" font-weight="800" font-size="86" fill="#FFF" letter-spacing="-2">SMTR</text></g></svg></div></div><div class="desc">Abstracte hart met puls. Warm en menselijk — zorgsegment.</div></div>
+
+      <div class="lc"><div class="h"><b>Hexagon Bolt</b><span class="nm">06</span></div><div class="stages"><div class="st lt"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(30,25)"><polygon points="85,5 160,45 160,125 85,165 10,125 10,45" fill="#1A2B33"/><polygon points="85,22 144,53 144,117 85,148 26,117 26,53" fill="#C8102E"/><path d="M76 50 L100 50 L84 90 L106 90 L80 130 L92 96 L72 96 Z" fill="#FFF"/><circle cx="148" cy="40" r="9" fill="#2E7D5B" stroke="#1A2B33" stroke-width="3"/></g><g transform="translate(220,0)"><text x="0" y="115" font-family="Inter,Arial" font-weight="900" font-size="88" fill="#1A2B33" letter-spacing="-2.5">SMTR</text></g></svg></div><div class="st dk"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(30,25)"><polygon points="85,5 160,45 160,125 85,165 10,125 10,45" fill="#FFF"/><polygon points="85,22 144,53 144,117 85,148 26,117 26,53" fill="#C8102E"/><path d="M76 50 L100 50 L84 90 L106 90 L80 130 L92 96 L72 96 Z" fill="#FFF"/><circle cx="148" cy="40" r="9" fill="#2E7D5B" stroke="#FFF" stroke-width="3"/></g><g transform="translate(220,0)"><text x="0" y="115" font-family="Inter,Arial" font-weight="900" font-size="88" fill="#FFF" letter-spacing="-2.5">SMTR</text></g></svg></div></div><div class="desc">Industrieel, tech-forward — sterk voor bouw &amp; industrie.</div></div>
+
+      <div class="lc"><div class="h"><b>Monoline Flame</b><span class="nm">07</span></div><div class="stages"><div class="st lt"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(40,30)"><path d="M85 0 C 70 35 40 50 50 95 C 55 130 100 140 110 110 C 115 95 100 90 95 95 C 105 60 130 50 120 20" fill="none" stroke="#C8102E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 150 H50 L60 130 L72 165 L82 145 H140" fill="none" stroke="#2E7D5B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(220,0)"><text x="0" y="115" font-family="Inter,Arial" font-weight="800" font-size="86" fill="#1A2B33" letter-spacing="-2">SMTR</text></g></svg></div><div class="st dk"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(40,30)"><path d="M85 0 C 70 35 40 50 50 95 C 55 130 100 140 110 110 C 115 95 100 90 95 95 C 105 60 130 50 120 20" fill="none" stroke="#C8102E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 150 H50 L60 130 L72 165 L82 145 H140" fill="none" stroke="#2E7D5B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(220,0)"><text x="0" y="115" font-family="Inter,Arial" font-weight="800" font-size="86" fill="#FFF" letter-spacing="-2">SMTR</text></g></svg></div></div><div class="desc">Doorlopende lijn vormt vlam &amp; puls. Premium high-end.</div></div>
+
+      <div class="lc"><div class="h"><b>Letter Stack</b><span class="nm">08</span></div><div class="stages"><div class="st lt"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(30,25)"><rect x="0" y="0" width="80" height="80" rx="14" fill="#C8102E"/><text x="40" y="58" text-anchor="middle" font-family="Inter,Arial" font-weight="900" font-size="56" fill="#FFF">S</text><rect x="84" y="0" width="80" height="80" rx="14" fill="#1A2B33"/><text x="124" y="58" text-anchor="middle" font-family="Inter,Arial" font-weight="900" font-size="56" fill="#FFF">M</text><rect x="0" y="84" width="80" height="80" rx="14" fill="#2E7D5B"/><text x="40" y="142" text-anchor="middle" font-family="Inter,Arial" font-weight="900" font-size="56" fill="#FFF">T</text><rect x="84" y="84" width="80" height="80" rx="14" fill="#F4F6F7"/><text x="124" y="142" text-anchor="middle" font-family="Inter,Arial" font-weight="900" font-size="56" fill="#1A2B33">R</text></g></svg></div><div class="st dk"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(30,25)"><rect x="0" y="0" width="80" height="80" rx="14" fill="#C8102E"/><text x="40" y="58" text-anchor="middle" font-family="Inter,Arial" font-weight="900" font-size="56" fill="#FFF">S</text><rect x="84" y="0" width="80" height="80" rx="14" fill="#FFF"/><text x="124" y="58" text-anchor="middle" font-family="Inter,Arial" font-weight="900" font-size="56" fill="#1A2B33">M</text><rect x="0" y="84" width="80" height="80" rx="14" fill="#2E7D5B"/><text x="40" y="142" text-anchor="middle" font-family="Inter,Arial" font-weight="900" font-size="56" fill="#FFF">T</text><rect x="84" y="84" width="80" height="80" rx="14" fill="#F4F6F7"/><text x="124" y="142" text-anchor="middle" font-family="Inter,Arial" font-weight="900" font-size="56" fill="#1A2B33">R</text></g></svg></div></div><div class="desc">Vier gekleurde letterblokken. Speels, sterk in social media.</div></div>
+
+      <div class="lc"><div class="h"><b>Arrow Rise</b><span class="nm">09</span></div><div class="stages"><div class="st lt"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(30,25)"><rect x="0" y="0" width="170" height="170" rx="22" fill="#1A2B33"/><path d="M30 130 L30 100 L60 100 L60 70 L90 70 L90 40 L120 40 L120 130 Z" fill="#FFF"/><path d="M30 130 L30 100 L60 100 Z" fill="#2E7D5B"/><path d="M60 100 L60 70 L90 70 Z" fill="#C8102E"/><path d="M120 30 L150 60 L130 60 L130 80 L110 80 L110 60 L90 60 Z" fill="#C8102E"/></g></svg></div><div class="st dk"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(30,25)"><rect x="0" y="0" width="170" height="170" rx="22" fill="#FFF"/><path d="M30 130 L30 100 L60 100 L60 70 L90 70 L90 40 L120 40 L120 130 Z" fill="#1A2B33"/><path d="M30 130 L30 100 L60 100 Z" fill="#2E7D5B"/><path d="M60 100 L60 70 L90 70 Z" fill="#C8102E"/><path d="M120 30 L150 60 L130 60 L130 80 L110 80 L110 60 L90 60 Z" fill="#C8102E"/></g></svg></div></div><div class="desc">Opwaartse pijl. Symbool voor leerproces &amp; bekwaamheidsgroei.</div></div>
+
+      <div class="lc"><div class="h"><b>Badge Stripe</b><span class="nm">10</span></div><div class="stages"><div class="st lt"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(30,20)"><rect x="0" y="0" width="170" height="170" rx="14" fill="#FFF" stroke="#1A2B33" stroke-width="4"/><polygon points="0,40 170,40 170,80 0,80" fill="#C8102E"/><polygon points="0,80 170,80 170,100 0,100" fill="#2E7D5B"/><text x="85" y="72" text-anchor="middle" font-family="Inter,Arial" font-weight="900" font-size="34" fill="#FFF" letter-spacing="-1">SMTR</text><text x="85" y="135" text-anchor="middle" font-family="Inter,Arial" font-weight="700" font-size="11" fill="#1A2B33" letter-spacing="2">EST. 2003</text></g></svg></div><div class="st dk"><svg viewBox="0 0 600 220" width="100%"><g transform="translate(30,20)"><rect x="0" y="0" width="170" height="170" rx="14" fill="#1A2B33" stroke="#FFF" stroke-width="4"/><polygon points="0,40 170,40 170,80 0,80" fill="#C8102E"/><polygon points="0,80 170,80 170,100 0,100" fill="#2E7D5B"/><text x="85" y="72" text-anchor="middle" font-family="Inter,Arial" font-weight="900" font-size="34" fill="#FFF" letter-spacing="-1">SMTR</text><text x="85" y="135" text-anchor="middle" font-family="Inter,Arial" font-weight="700" font-size="11" fill="#FFF" letter-spacing="2">EST. 2003</text></g></svg></div></div><div class="desc">Officiële badge. Premium, autoritair — overheid &amp; corporate.</div></div>
+
+    </div>
+  </section>
+
+  <!-- KLEUREN -->
+  <section id="ix-kleuren">
+    <div class="sh">
+      <div><span class="num">03 — KLEURPALET</span><h2>Rood, groen en wit als basis</h2></div>
+      <p class="desc">Rood = urgentie. Groen = vitaliteit. In de Nederlandse BHV-markt vrijwel onbezet.</p>
+    </div>
+    <div class="pal">
+      <div class="sw"><div class="clr" style="background:#C8102E">PRIMARY</div><div class="info"><b>SMTR Red</b><span>#C8102E</span></div></div>
+      <div class="sw"><div class="clr" style="background:#2E7D5B">SECONDARY</div><div class="info"><b>SMTR Green</b><span>#2E7D5B</span></div></div>
+      <div class="sw"><div class="clr" style="background:#1A2B33">DARK</div><div class="info"><b>Antraciet</b><span>#1A2B33</span></div></div>
+      <div class="sw"><div class="clr" style="background:#5A6770">TEXT</div><div class="info"><b>Mid Grey</b><span>#5A6770</span></div></div>
+      <div class="sw"><div class="clr" style="background:#F4F6F7;color:#1A2B33">SURFACE</div><div class="info"><b>Light Surface</b><span>#F4F6F7</span></div></div>
+      <div class="sw"><div class="clr" style="background:#F0F4F2;color:#1A2B33">ACCENT</div><div class="info"><b>Soft Accent</b><span>#F0F4F2</span></div></div>
+    </div>
+  </section>
+
+  <!-- TYPOGRAFIE -->
+  <section class="alt" id="ix-typo">
+    <div class="sh">
+      <div><span class="num">04 — TYPOGRAFIE</span><h2>Inter — modern en toegankelijk</h2></div>
+      <p class="desc">Eén familie voor headings én body. Gratis via Google Fonts.</p>
+    </div>
+    <div class="typo">
+      <div class="tc"><div class="lab">HEADINGS · INTER 800/900</div><div class="show h">Aa Bb 123</div><div class="specs">Modern, geometrisch. Letter-spacing <b>-1.5px</b> voor display.</div></div>
+      <div class="tc"><div class="lab">BODY · INTER 400/500</div><div class="show b">De praktijktraining die blijft hangen.</div><div class="specs">Optimaal leesbaar op web en print. Line-height <b>1.55</b>.</div></div>
+    </div>
+  </section>
+
+  <!-- DOELGROEPEN -->
+  <section id="ix-doelgroepen">
+    <div class="sh">
+      <div><span class="num">05 — DOELGROEPEN</span><h2>Eén partner, vier werelden</h2></div>
+      <p class="desc">Toon en casuïstiek afgestemd op de branche.</p>
+    </div>
+    <div class="auds">
+      <div class="au"><b class="t">MKB &amp; kantoren</b><p>Wettelijk verplichte BHV in één afspraak. Plus jaarlijkse herhaling.</p><div class="tags"><span class="tag">BHV Basis</span><span class="tag">Herhaling</span><span class="tag">RI&amp;E</span></div></div>
+      <div class="au"><b class="t">Bouw &amp; industrie</b><p>VCA-Basis &amp; VOL voor (zzp-)medewerkers. Snel certificeren.</p><div class="tags"><span class="tag">VCA Basis</span><span class="tag">VCA VOL</span><span class="tag">Hijsen</span></div></div>
+      <div class="au"><b class="t">Zorg &amp; particulieren</b><p>Reanimatie &amp; AED volgens NRR-richtlijnen 2026.</p><div class="tags"><span class="tag">Reanimatie</span><span class="tag">AED</span><span class="tag">EHBO</span></div></div>
+      <div class="au"><b class="t">Overheid &amp; corporates</b><p>Raamcontracten, multi-site in-company, audittrail.</p><div class="tags"><span class="tag">Raamcontract</span><span class="tag">Multi-site</span><span class="tag">Audit</span></div></div>
+    </div>
+  </section>
+
+  <!-- PAGES -->
+  <section class="alt" id="ix-pages">
+    <div class="sh">
+      <div><span class="num">06 — WERKENDE PAGINA'S</span><h2>Boeken en contact opnemen</h2></div>
+      <p class="desc">Statische HTML, gekoppeld aan Google Sheets en Formspree.</p>
+    </div>
+    <div class="pages">
+      <div class="pc">
+        <div class="br"><span class="dt"></span><span class="dt"></span><span class="dt"></span><span class="url">smtr.nl/book.html</span></div>
+        <div class="body">
+          <div><h3>Cursus boeken in 30 sec.</h3><p class="pd">Datum kiezen, formulier invullen, direct bevestiging per e-mail.</p></div>
+          <ul>
+            <li>Live data uit Google Sheets — nieuwe data = één regel toevoegen</li>
+            <li>"Nog 4 plekken" automatisch berekend</li>
+            <li>Modal-formulier met auto-bevestiging via Formspree</li>
+            <li>Volgeboekte data automatisch grijs &amp; niet klikbaar</li>
+          </ul>
+          <div class="ac"><span class="b bp" onclick="sendPrompt('Toon de SMTR boekingsdemo opnieuw')">Open demo →</span></div>
+        </div>
+      </div>
+      <div class="pc">
+        <div class="br"><span class="dt"></span><span class="dt"></span><span class="dt"></span><span class="url">smtr.nl/contact.html</span></div>
+        <div class="body">
+          <div><h3>Informatieaanvraag</h3><p class="pd">Voor in-company offertes en advies. Reactie binnen één werkdag.</p></div>
+          <ul>
+            <li>Onderwerp-checkboxes voor snelle triage</li>
+            <li>Aantal personen &amp; gewenste startperiode</li>
+            <li>Honeypot &amp; reCAPTCHA tegen spam</li>
+            <li>Doorklik naar boekingspagina</li>
+          </ul>
+          <div class="ac"><span class="b bp" onclick="sendPrompt('Toon de SMTR contactpagina opnieuw')">Open contact →</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta">
+    <div class="row">
+      <div>
+        <div class="eb">VOLGENDE STAP</div>
+        <h2>Welke richting wordt het, Lies?</h2>
+        <p>Geef aan welke 1-3 logo's op je shortlist staan — dan werken we die volledig uit met varianten en passen we de website aan.</p>
+      </div>
+      <div class="right">
+        <span class="b bp" onclick="sendPrompt('Lies heeft haar shortlist gekozen, ik geef de logo nummers door')">Logo kiezen</span>
+        <span class="b bg" onclick="sendPrompt('Lies wil graag de presentatie als deelbare link.')">Stuur als link</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="ftr">
+    <div class="grd">
+      <div>
+        <div class="lo">SMTR<span class="dt" style="color:var(--r)">.</span></div>
+        <p>Safety &amp; Medical Training BV — al 20+ jaar praktijkgerichte BHV-, VCA- en reanimatietrainingen.</p>
+        <p>Halfweg/Molenwatering · 3201 KX Spijkenisse · 0181-000000</p>
+      </div>
+      <div>
+        <h4>Pagina's</h4>
+        <ul>
+          <li><a onclick="ixScroll('top')">Branding presentatie</a></li>
+          <li><a onclick="sendPrompt('Toon de SMTR boekingsdemo opnieuw')">Boekingsdemo</a></li>
+          <li><a onclick="sendPrompt('Toon de SMTR contactpagina opnieuw')">Contactpagina</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Branding</h4>
+        <ul>
+          <li><a onclick="ixScroll('logos')">Logo concepten</a></li>
+          <li><a onclick="ixScroll('kleuren')">Kleurpalet</a></li>
+          <li><a onclick="ixScroll('typo')">Typografie</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Documenten</h4>
+        <ul>
+          <li>One-pager (PDF)</li>
+          <li>Branding strategie (Word)</li>
+          <li>Setup-instructies</li>
+        </ul>
+      </div>
+    </div>
+    <div class="lg">
+      <span>© 2026 SMTR — Branding concept v1.0 · presentatie voor Lies</span>
+      <span>index.html · gemaakt mei 2026</span>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function ixScroll(id){
+  const map={top:'ix-top',logos:'ix-logos',kleuren:'ix-kleuren',typo:'ix-typo',doelgroepen:'ix-doelgroepen',pages:'ix-pages'};
+  const el=document.getElementById(map[id]||id);
+  if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+}
+</script>
